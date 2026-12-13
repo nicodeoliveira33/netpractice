@@ -38,11 +38,9 @@ The `net_practice` folder (the HTML/JS training interface) is not part of the re
 If `run.sh` does not work, start a local web server from the `net_practice` folder and open the page in a browser:
 
 ```bash
-python3 -m http.server 50000 --bind 127.0.0.1
-# then open http://127.0.0.1:50000
+python3 -m http.server 49242
+# then open http://localhost:49242
 ```
-
-On my Mac, `run.sh` failed (`ss` is not available on macOS, and the default IPv6 bind of Python 3.14 gave `Address already in use`). Binding to `127.0.0.1` on a free port fixed it. `lsof -i :<port>` shows which program is already using a port.
 
 ### 🧑‍💻 Training and exporting
 
