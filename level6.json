@@ -1,1 +1,1 @@
-{"routes":{"Ar1":{"route":"0.0.0.0/0","gate":"82.52.93.254"},"Rr1":{"route":"default"},"Ir1":{"route":"82.52.93.227/25"}},"ifs":{"A1":{"mask":"255.255.255.128"},"R1":{"ip":"82.52.93.254"},"R2":{},"S1":{},"Somewhere on the Net":{},"I1":{}}}
+{"routes":{"Ar1":{"route":"default","gate":"82.52.93.226"},"Rr1":{"route":"default"},"Ir1":{"route":"82.52.93.128/25"}},"ifs":{"A1":{"mask":"/25"},"R1":{"ip":"82.52.93.226"},"R2":{},"S1":{},"Somewhere on the Net":{},"I1":{}}}
